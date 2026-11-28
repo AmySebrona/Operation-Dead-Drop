@@ -78,6 +78,79 @@ class Planner:
                     best_path = path
             if best is not None:
                 return direction(pos, best_path[0])
+        # No safe frontier – consider a risk move using belief map
+        belief = info.get("belief_map", {})
+        if belief:
+            # choose cell with minimal probability
+            target, prob = min(belief.items(), key=lambda kv: kv[1])
+            # only gamble if probability below 0.2
+            if prob < 0.2:
+                for nb in neighbours(pos):
+                    if nb == target:
+                        return direction(pos, nb)
+                # otherwise step to neighbour with lowest belief
+                nb = min(neighbours(pos), key=lambda x: belief.get(x, 1.0))
+                return direction(pos, nb)
+        # If we cannot safely gamble, head back to MP via safe visited cells if possible
+        if pos != MP:
+            path = bfs_path(pos, {MP}, allowed)
+            if path:
+                return direction(pos, path[0])
+        # fallback: stay (blocked) – will consume an action but keep alive.
+        return ("MOVE", "N")
+        belief = info.get("belief_map", {})
+        if belief:
+            # choose cell with minimal probability
+            target, prob = min(belief.items(), key=lambda kv: kv[1])
+            # only gamble if probability below 0.2
+            if prob < 0.2:
+                for nb in neighbours(pos):
+                    if nb == target:
+                        return direction(pos, nb)
+                # otherwise step to neighbour with lowest belief
+                nb = min(neighbours(pos), key=lambda x: belief.get(x, 1.0))
+                return direction(pos, nb)
+        # If we cannot safely gamble, head back to MP via safe visited cells if possible
+        if pos != MP:
+            path = bfs_path(pos, {MP}, allowed)
+            if path:
+                return direction(pos, path[0])
+        # fallback: stay (blocked) – will consume an action but keep alive.
+        return ("MOVE", "N")
+
+        info = self.kb.ask()
+        safe = info["proven_safe"]
+        visited = self.kb.visited
+        allowed = visited.union(safe)
+        pos = percept["pos"]
+        actions_left = percept["actions_left"]
+        has_file = percept["has_file"]
+        # Return home if we have the file
+        if has_file:
+            if pos == MP:
+                return ("EXTRACT",)
+            path = bfs_path(pos, {MP}, allowed)
+            if path:
+                return direction(pos, path[0])
+        # Search for the file – explore safe unvisited cells
+        unvisited_safe = safe - visited
+        if unvisited_safe:
+            candidates = info["file_candidates"]
+            best = None
+            best_score = -1
+            best_path: List[Tuple[int, int]] = []
+            for cell in unvisited_safe:
+                path = bfs_path(pos, {cell}, allowed)
+                if not path:
+                    continue
+                elim = sum(1 for c in candidates if manhattan(cell, c) <= 2)
+                score = elim - len(path)  # favor short paths with high elimination
+                if score > best_score:
+                    best_score = score
+                    best = cell
+                    best_path = path
+            if best is not None:
+                return direction(pos, best_path[0])
         # No safe frontier – risk move using belief map
         belief = info.get("belief_map", {})
         if belief:

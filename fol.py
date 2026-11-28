@@ -263,4 +263,4 @@ def percept_to_facts(percept: Dict) -> Set[Atom]:
         facts.add(Atom('NoSignal', (pos,)))
     # Adjacent relationships are encoded elsewhere (static knowledge)
     return facts
-"""
+
