@@ -1,5 +1,5 @@
-"""kb.py
-Level 1 propositional knowledge base for Operation DEAD DROP.
+﻿"""kb.py
+Levelâ€¯1 propositional knowledge base for Operation DEAD DROP.
 Implements TELL to ingest percepts and ASK to return proven safe cells,
 proven mine cells, file candidates and a simple proof string.
 """
@@ -22,11 +22,11 @@ class KnowledgeBase:
         self.possible_file: Set[Cell] = all_cells.copy()
         # Visited cells
         self.visited: Set[Cell] = set()
-        # Human‑readable proof log (keeps last few entries)
+        # Humanâ€‘readable proof log (keeps last few entries)
         self.proofs: List[str] = []
 
     # ---------------------------------------------------------------------
-    # TELL – ingest a percept
+    # TELL â€“ ingest a percept
     # ---------------------------------------------------------------------
     def tell(self, percept: Dict, prev_pos: Cell | None = None) -> None:
         """Update internal state from a percept.
@@ -39,19 +39,19 @@ class KnowledgeBase:
         last_result: str = percept["last_result"]
 
         self.visited.add(pos)
-        # Alive cell → cannot be a mine (and not a file unless we just found it)
+        # Alive cell â†’ cannot be a mine (and not a file unless we just found it)
         if percept["agent_alive"]:
             self.safe.add(pos)
             self.possible_mines.discard(pos)
             if not has_file and last_result != "FOUND_FILE":
                 self.possible_file.discard(pos)
-                self.proofs.append(f"Cell {pos} alive → not a mine, not a file.")
+                self.proofs.append(f"Cell {pos} alive â†’ not a mine, not a file.")
         else:
-            # Stepped on a mine – record as proved mine
+            # Stepped on a mine â€“ record as proved mine
             self.proved_mines.add(pos)
             self.safe.discard(pos)
             self.possible_mines.add(pos)
-            self.proofs.append(f"Stepped on mine at {pos} → proved mine.")
+            self.proofs.append(f"Stepped on mine at {pos} â†’ proved mine.")
             return
 
         # -----------------------------------------------------------------
@@ -61,10 +61,10 @@ class KnowledgeBase:
         if not tremor:
             self.safe.update(nb)
             self.possible_mines.difference_update(nb)
-            self.proofs.append(f"Tremor=False at {pos} → neighbours {nb} safe.")
+            self.proofs.append(f"Tremor=False at {pos} â†’ neighbours {nb} safe.")
         else:
-            # At least one neighbour contains a mine – keep clause for later model counting
-            self.proofs.append(f"Tremor=True at {pos} → at least one of {nb} is a mine.")
+            # At least one neighbour contains a mine â€“ keep clause for later model counting
+            self.proofs.append(f"Tremor=True at {pos} â†’ at least one of {nb} is a mine.")
 
         # -----------------------------------------------------------------
         # Signal handling (file distance clues)
@@ -80,23 +80,23 @@ class KnowledgeBase:
                 elif signal == "NONE" and (d >= 3 or d == 0):
                     new_file_set.add(cell)
             # Remove cells already known safe (they cannot host the file)
-            self.possible_file = new_file_set - self.safe
-            self.proofs.append(f"Signal {signal} at {pos} → file candidates {len(self.possible_file)}.")
+            self.possible_file = new_file_set - self.visited
+            self.proofs.append(f"Signal {signal} at {pos} â†’ file candidates {len(self.possible_file)}.")
         else:
-            # File already held – no need for location reasoning
+            # File already held â€“ no need for location reasoning
             self.possible_file.clear()
-            self.proofs.append(f"File held at {pos} – cleared file candidates.")
+            self.proofs.append(f"File held at {pos} â€“ cleared file candidates.")
 
     # ---------------------------------------------------------------------
-    # ASK – expose current deductions
+    # ASK â€“ expose current deductions
     # ---------------------------------------------------------------------
     def ask(self) -> Dict[str, Any]:
         """Return a dictionary with current knowledge.
-        * proven_safe – cells known not to contain a mine
-        * proven_mine – cells proven to be mines
-        * file_candidates – possible file locations
-        * belief_map – uniform P(mine) for remaining unknown cells
-        * proof – recent proof snippets
+        * proven_safe â€“ cells known not to contain a mine
+        * proven_mine â€“ cells proven to be mines
+        * file_candidates â€“ possible file locations
+        * belief_map â€“ uniform P(mine) for remaining unknown cells
+        * proof â€“ recent proof snippets
         """
         unknown = self.possible_mines - self.proved_mines
         remaining_min = max(0, 3 - len(self.proved_mines))
@@ -113,6 +113,6 @@ class KnowledgeBase:
             "proof": proof_str,
         }
 
-    # Utility for planner – Manhattan distance to MP
+    # Utility for planner â€“ Manhattan distance to MP
     def distance_to_mp(self, from_cell: Cell) -> int:
         return manhattan(from_cell, MP)

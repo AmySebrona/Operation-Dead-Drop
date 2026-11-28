@@ -1,0 +1,21 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install -r requirements.txt pytest
+      - name: Unit and end-to-end tests
+        run: python -m pytest tests -q
+      - name: Practice maps (agent must extract the file and stay alive)
+        run: |
+          python run_practice.py map_A | head -1
+          python run_practice.py map_B | head -1
