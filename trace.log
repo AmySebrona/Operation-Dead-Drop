@@ -1,0 +1,412 @@
+2026-11-28 11:24:07,424 INFO RESET percept: {'pos': (1, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'START', 'agent_alive': True, 'has_file': False, 'actions_left': 100, 'mission_over': False}
+2026-11-28 11:24:07,424 INFO TELL percept: {'pos': (1, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'START', 'agent_alive': True, 'has_file': False, 'actions_left': 100, 'mission_over': False}
+2026-11-28 11:24:07,425 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:07,426 INFO STEP result percept: {'pos': (2, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 99, 'mission_over': False}
+2026-11-28 11:24:07,426 INFO TELL percept: {'pos': (2, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 99, 'mission_over': False}
+2026-11-28 11:24:07,426 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:07,426 INFO STEP result percept: {'pos': (3, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 98, 'mission_over': False}
+2026-11-28 11:24:07,426 INFO TELL percept: {'pos': (3, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 98, 'mission_over': False}
+2026-11-28 11:24:07,427 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:07,427 INFO STEP result percept: {'pos': (4, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 97, 'mission_over': False}
+2026-11-28 11:24:07,427 INFO TELL percept: {'pos': (4, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 97, 'mission_over': False}
+2026-11-28 11:24:07,427 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:07,427 INFO STEP result percept: {'pos': (5, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 96, 'mission_over': False}
+2026-11-28 11:24:07,427 INFO TELL percept: {'pos': (5, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 96, 'mission_over': False}
+2026-11-28 11:24:07,427 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:07,427 INFO STEP result percept: {'pos': (6, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 95, 'mission_over': False}
+2026-11-28 11:24:07,427 INFO TELL percept: {'pos': (6, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 95, 'mission_over': False}
+2026-11-28 11:24:07,427 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:07,427 INFO STEP result percept: {'pos': (7, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 94, 'mission_over': False}
+2026-11-28 11:24:07,427 INFO TELL percept: {'pos': (7, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 94, 'mission_over': False}
+2026-11-28 11:24:07,427 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:07,427 INFO STEP result percept: {'pos': (8, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 93, 'mission_over': False}
+2026-11-28 11:24:07,427 INFO TELL percept: {'pos': (8, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 93, 'mission_over': False}
+2026-11-28 11:24:07,427 INFO ASK next action -> ('MOVE', 'E')
+2026-11-28 11:24:07,427 INFO STEP result percept: {'pos': (8, 2), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 92, 'mission_over': False}
+2026-11-28 11:24:07,427 INFO TELL percept: {'pos': (8, 2), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 92, 'mission_over': False}
+2026-11-28 11:24:07,427 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:07,427 INFO STEP result percept: {'pos': (7, 2), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 91, 'mission_over': False}
+2026-11-28 11:24:07,428 INFO TELL percept: {'pos': (7, 2), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 91, 'mission_over': False}
+2026-11-28 11:24:07,428 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:07,428 INFO STEP result percept: {'pos': (6, 2), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 90, 'mission_over': False}
+2026-11-28 11:24:07,428 INFO TELL percept: {'pos': (6, 2), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 90, 'mission_over': False}
+2026-11-28 11:24:07,428 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:07,428 INFO STEP result percept: {'pos': (5, 2), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 89, 'mission_over': False}
+2026-11-28 11:24:07,428 INFO TELL percept: {'pos': (5, 2), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 89, 'mission_over': False}
+2026-11-28 11:24:07,428 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:07,428 INFO STEP result percept: {'pos': (4, 2), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 88, 'mission_over': False}
+2026-11-28 11:24:07,428 INFO TELL percept: {'pos': (4, 2), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 88, 'mission_over': False}
+2026-11-28 11:24:07,428 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:07,428 INFO STEP result percept: {'pos': (3, 2), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 87, 'mission_over': False}
+2026-11-28 11:24:07,428 INFO TELL percept: {'pos': (3, 2), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 87, 'mission_over': False}
+2026-11-28 11:24:07,428 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:07,428 INFO STEP result percept: {'pos': (2, 2), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 86, 'mission_over': False}
+2026-11-28 11:24:07,428 INFO TELL percept: {'pos': (2, 2), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 86, 'mission_over': False}
+2026-11-28 11:24:07,428 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:07,428 INFO STEP result percept: {'pos': (1, 2), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 85, 'mission_over': False}
+2026-11-28 11:24:07,428 INFO TELL percept: {'pos': (1, 2), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 85, 'mission_over': False}
+2026-11-28 11:24:07,428 INFO ASK next action -> ('MOVE', 'E')
+2026-11-28 11:24:07,428 INFO STEP result percept: {'pos': (1, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 84, 'mission_over': False}
+2026-11-28 11:24:07,428 INFO TELL percept: {'pos': (1, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 84, 'mission_over': False}
+2026-11-28 11:24:07,428 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:07,429 INFO STEP result percept: {'pos': (2, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 83, 'mission_over': False}
+2026-11-28 11:24:07,429 INFO TELL percept: {'pos': (2, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 83, 'mission_over': False}
+2026-11-28 11:24:07,429 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:07,429 INFO STEP result percept: {'pos': (3, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 82, 'mission_over': False}
+2026-11-28 11:24:07,429 INFO TELL percept: {'pos': (3, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 82, 'mission_over': False}
+2026-11-28 11:24:07,429 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:07,429 INFO STEP result percept: {'pos': (4, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 81, 'mission_over': False}
+2026-11-28 11:24:07,429 INFO TELL percept: {'pos': (4, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 81, 'mission_over': False}
+2026-11-28 11:24:07,429 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:07,429 INFO STEP result percept: {'pos': (5, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 80, 'mission_over': False}
+2026-11-28 11:24:07,429 INFO TELL percept: {'pos': (5, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 80, 'mission_over': False}
+2026-11-28 11:24:07,429 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:07,429 INFO STEP result percept: {'pos': (6, 3), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 79, 'mission_over': False}
+2026-11-28 11:24:07,429 INFO TELL percept: {'pos': (6, 3), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 79, 'mission_over': False}
+2026-11-28 11:24:07,429 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:07,429 INFO STEP result percept: {'pos': (5, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 78, 'mission_over': False}
+2026-11-28 11:24:07,429 INFO TELL percept: {'pos': (5, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 78, 'mission_over': False}
+2026-11-28 11:24:07,429 INFO ASK next action -> ('MOVE', 'E')
+2026-11-28 11:24:07,429 INFO STEP result percept: {'pos': (5, 4), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 77, 'mission_over': False}
+2026-11-28 11:24:07,429 INFO TELL percept: {'pos': (5, 4), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 77, 'mission_over': False}
+2026-11-28 11:24:07,429 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:07,429 INFO STEP result percept: {'pos': (6, 4), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 76, 'mission_over': False}
+2026-11-28 11:24:07,429 INFO TELL percept: {'pos': (6, 4), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 76, 'mission_over': False}
+2026-11-28 11:24:07,429 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:07,430 INFO STEP result percept: {'pos': (7, 4), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 75, 'mission_over': False}
+2026-11-28 11:24:07,430 INFO TELL percept: {'pos': (7, 4), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 75, 'mission_over': False}
+2026-11-28 11:24:07,430 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:07,430 INFO STEP result percept: {'pos': (6, 4), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 74, 'mission_over': False}
+2026-11-28 11:24:07,430 INFO TELL percept: {'pos': (6, 4), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 74, 'mission_over': False}
+2026-11-28 11:24:07,430 INFO ASK next action -> ('MOVE', 'E')
+2026-11-28 11:24:07,430 INFO STEP result percept: {'pos': (6, 5), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 73, 'mission_over': False}
+2026-11-28 11:24:07,430 INFO TELL percept: {'pos': (6, 5), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 73, 'mission_over': False}
+2026-11-28 11:24:07,430 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:07,430 INFO STEP result percept: {'pos': (5, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 72, 'mission_over': False}
+2026-11-28 11:24:07,430 INFO TELL percept: {'pos': (5, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 72, 'mission_over': False}
+2026-11-28 11:24:07,430 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:07,430 INFO STEP result percept: {'pos': (4, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 71, 'mission_over': False}
+2026-11-28 11:24:07,430 INFO TELL percept: {'pos': (4, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 71, 'mission_over': False}
+2026-11-28 11:24:07,430 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:07,430 INFO STEP result percept: {'pos': (3, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 70, 'mission_over': False}
+2026-11-28 11:24:07,430 INFO TELL percept: {'pos': (3, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 70, 'mission_over': False}
+2026-11-28 11:24:07,430 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:07,430 INFO STEP result percept: {'pos': (2, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 69, 'mission_over': False}
+2026-11-28 11:24:07,430 INFO TELL percept: {'pos': (2, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 69, 'mission_over': False}
+2026-11-28 11:24:07,430 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:07,430 INFO STEP result percept: {'pos': (1, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 68, 'mission_over': False}
+2026-11-28 11:24:07,430 INFO TELL percept: {'pos': (1, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 68, 'mission_over': False}
+2026-11-28 11:24:07,430 INFO ASK next action -> ('MOVE', 'E')
+2026-11-28 11:24:07,430 INFO STEP result percept: {'pos': (1, 6), 'tremor': False, 'signal': 'WEAK', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 67, 'mission_over': False}
+2026-11-28 11:24:07,431 INFO TELL percept: {'pos': (1, 6), 'tremor': False, 'signal': 'WEAK', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 67, 'mission_over': False}
+2026-11-28 11:24:07,431 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:07,431 INFO STEP result percept: {'pos': (2, 6), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 66, 'mission_over': False}
+2026-11-28 11:24:07,431 INFO TELL percept: {'pos': (2, 6), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 66, 'mission_over': False}
+2026-11-28 11:24:07,431 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:07,431 INFO STEP result percept: {'pos': (3, 6), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 65, 'mission_over': False}
+2026-11-28 11:24:07,431 INFO TELL percept: {'pos': (3, 6), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 65, 'mission_over': False}
+2026-11-28 11:24:07,431 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:07,431 INFO STEP result percept: {'pos': (4, 6), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 64, 'mission_over': False}
+2026-11-28 11:24:07,431 INFO TELL percept: {'pos': (4, 6), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 64, 'mission_over': False}
+2026-11-28 11:24:07,431 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:07,431 INFO STEP result percept: {'pos': (5, 6), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 63, 'mission_over': False}
+2026-11-28 11:24:07,431 INFO TELL percept: {'pos': (5, 6), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 63, 'mission_over': False}
+2026-11-28 11:24:07,431 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:07,431 INFO STEP result percept: {'pos': (4, 6), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 62, 'mission_over': False}
+2026-11-28 11:24:07,431 INFO TELL percept: {'pos': (4, 6), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 62, 'mission_over': False}
+2026-11-28 11:24:07,431 INFO ASK next action -> ('MOVE', 'E')
+2026-11-28 11:24:07,431 INFO STEP result percept: {'pos': (4, 7), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 61, 'mission_over': False}
+2026-11-28 11:24:07,431 INFO TELL percept: {'pos': (4, 7), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 61, 'mission_over': False}
+2026-11-28 11:24:07,431 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:07,431 INFO STEP result percept: {'pos': (5, 7), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 60, 'mission_over': False}
+2026-11-28 11:24:07,431 INFO TELL percept: {'pos': (5, 7), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 60, 'mission_over': False}
+2026-11-28 11:24:07,432 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:07,432 INFO STEP result percept: {'pos': (6, 7), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 59, 'mission_over': False}
+2026-11-28 11:24:07,432 INFO TELL percept: {'pos': (6, 7), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 59, 'mission_over': False}
+2026-11-28 11:24:07,432 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:07,432 INFO STEP result percept: {'pos': (5, 7), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 58, 'mission_over': False}
+2026-11-28 11:24:07,432 INFO TELL percept: {'pos': (5, 7), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 58, 'mission_over': False}
+2026-11-28 11:24:07,433 INFO ASK next action -> ('MOVE', 'E')
+2026-11-28 11:24:07,433 INFO STEP result percept: {'pos': (5, 8), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 57, 'mission_over': False}
+2026-11-28 11:24:07,433 INFO TELL percept: {'pos': (5, 8), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 57, 'mission_over': False}
+2026-11-28 11:24:07,433 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:07,433 INFO STEP result percept: {'pos': (6, 8), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 56, 'mission_over': False}
+2026-11-28 11:24:07,433 INFO TELL percept: {'pos': (6, 8), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 56, 'mission_over': False}
+2026-11-28 11:24:07,433 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:07,433 INFO STEP result percept: {'pos': (5, 8), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 55, 'mission_over': False}
+2026-11-28 11:24:07,433 INFO TELL percept: {'pos': (5, 8), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 55, 'mission_over': False}
+2026-11-28 11:24:07,433 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:07,433 INFO STEP result percept: {'pos': (4, 8), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 54, 'mission_over': False}
+2026-11-28 11:24:07,433 INFO TELL percept: {'pos': (4, 8), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 54, 'mission_over': False}
+2026-11-28 11:24:07,433 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:07,433 INFO STEP result percept: {'pos': (3, 8), 'tremor': False, 'signal': 'WEAK', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 53, 'mission_over': False}
+2026-11-28 11:24:07,433 INFO TELL percept: {'pos': (3, 8), 'tremor': False, 'signal': 'WEAK', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 53, 'mission_over': False}
+2026-11-28 11:24:07,434 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:07,434 INFO STEP result percept: {'pos': (2, 8), 'tremor': False, 'signal': 'STRONG', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 52, 'mission_over': False}
+2026-11-28 11:24:07,434 INFO TELL percept: {'pos': (2, 8), 'tremor': False, 'signal': 'STRONG', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 52, 'mission_over': False}
+2026-11-28 11:24:07,434 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:07,434 INFO STEP result percept: {'pos': (1, 8), 'tremor': False, 'signal': 'NONE', 'last_result': 'FOUND_FILE', 'agent_alive': True, 'has_file': True, 'actions_left': 51, 'mission_over': False}
+2026-11-28 11:24:07,434 INFO TELL percept: {'pos': (1, 8), 'tremor': False, 'signal': 'NONE', 'last_result': 'FOUND_FILE', 'agent_alive': True, 'has_file': True, 'actions_left': 51, 'mission_over': False}
+2026-11-28 11:24:07,434 INFO ASK next action -> ('MOVE', 'W')
+2026-11-28 11:24:07,434 INFO STEP result percept: {'pos': (1, 7), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': True, 'actions_left': 50, 'mission_over': False}
+2026-11-28 11:24:07,434 INFO TELL percept: {'pos': (1, 7), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': True, 'actions_left': 50, 'mission_over': False}
+2026-11-28 11:24:07,434 INFO ASK next action -> ('MOVE', 'W')
+2026-11-28 11:24:07,434 INFO STEP result percept: {'pos': (1, 6), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': True, 'actions_left': 49, 'mission_over': False}
+2026-11-28 11:24:07,434 INFO TELL percept: {'pos': (1, 6), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': True, 'actions_left': 49, 'mission_over': False}
+2026-11-28 11:24:07,434 INFO ASK next action -> ('MOVE', 'W')
+2026-11-28 11:24:07,434 INFO STEP result percept: {'pos': (1, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': True, 'actions_left': 48, 'mission_over': False}
+2026-11-28 11:24:07,434 INFO TELL percept: {'pos': (1, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': True, 'actions_left': 48, 'mission_over': False}
+2026-11-28 11:24:07,434 INFO ASK next action -> ('MOVE', 'W')
+2026-11-28 11:24:07,434 INFO STEP result percept: {'pos': (1, 4), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': True, 'actions_left': 47, 'mission_over': False}
+2026-11-28 11:24:07,434 INFO TELL percept: {'pos': (1, 4), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': True, 'actions_left': 47, 'mission_over': False}
+2026-11-28 11:24:07,434 INFO ASK next action -> ('MOVE', 'W')
+2026-11-28 11:24:07,434 INFO STEP result percept: {'pos': (1, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': True, 'actions_left': 46, 'mission_over': False}
+2026-11-28 11:24:07,435 INFO TELL percept: {'pos': (1, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': True, 'actions_left': 46, 'mission_over': False}
+2026-11-28 11:24:07,435 INFO ASK next action -> ('MOVE', 'W')
+2026-11-28 11:24:07,435 INFO STEP result percept: {'pos': (1, 2), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': True, 'actions_left': 45, 'mission_over': False}
+2026-11-28 11:24:07,435 INFO TELL percept: {'pos': (1, 2), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': True, 'actions_left': 45, 'mission_over': False}
+2026-11-28 11:24:07,435 INFO ASK next action -> ('MOVE', 'W')
+2026-11-28 11:24:07,435 INFO STEP result percept: {'pos': (1, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': True, 'actions_left': 44, 'mission_over': False}
+2026-11-28 11:24:07,435 INFO TELL percept: {'pos': (1, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': True, 'actions_left': 44, 'mission_over': False}
+2026-11-28 11:24:07,435 INFO ASK next action -> ('EXTRACT',)
+2026-11-28 11:24:07,435 INFO STEP result percept: {'pos': (1, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'EXTRACTED', 'agent_alive': True, 'has_file': True, 'actions_left': 43, 'mission_over': True}
+2026-11-28 11:24:07,435 INFO MISSION summary: {'map': 'map_A', 'file_extracted': True, 'agent_alive': True, 'actions_used': 57, 'actions_left': 43}
+2026-11-28 11:24:14,912 INFO RESET percept: {'pos': (1, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'START', 'agent_alive': True, 'has_file': False, 'actions_left': 100, 'mission_over': False}
+2026-11-28 11:24:14,912 INFO TELL percept: {'pos': (1, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'START', 'agent_alive': True, 'has_file': False, 'actions_left': 100, 'mission_over': False}
+2026-11-28 11:24:14,912 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,912 INFO STEP result percept: {'pos': (2, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 99, 'mission_over': False}
+2026-11-28 11:24:14,912 INFO TELL percept: {'pos': (2, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 99, 'mission_over': False}
+2026-11-28 11:24:14,912 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,913 INFO STEP result percept: {'pos': (3, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 98, 'mission_over': False}
+2026-11-28 11:24:14,913 INFO TELL percept: {'pos': (3, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 98, 'mission_over': False}
+2026-11-28 11:24:14,913 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,913 INFO STEP result percept: {'pos': (4, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 97, 'mission_over': False}
+2026-11-28 11:24:14,913 INFO TELL percept: {'pos': (4, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 97, 'mission_over': False}
+2026-11-28 11:24:14,913 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,913 INFO STEP result percept: {'pos': (5, 1), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 96, 'mission_over': False}
+2026-11-28 11:24:14,913 INFO TELL percept: {'pos': (5, 1), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 96, 'mission_over': False}
+2026-11-28 11:24:14,913 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,913 INFO STEP result percept: {'pos': (4, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 95, 'mission_over': False}
+2026-11-28 11:24:14,913 INFO TELL percept: {'pos': (4, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 95, 'mission_over': False}
+2026-11-28 11:24:14,913 INFO ASK next action -> ('MOVE', 'E')
+2026-11-28 11:24:14,913 INFO STEP result percept: {'pos': (4, 2), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 94, 'mission_over': False}
+2026-11-28 11:24:14,913 INFO TELL percept: {'pos': (4, 2), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 94, 'mission_over': False}
+2026-11-28 11:24:14,913 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,913 INFO STEP result percept: {'pos': (3, 2), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 93, 'mission_over': False}
+2026-11-28 11:24:14,913 INFO TELL percept: {'pos': (3, 2), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 93, 'mission_over': False}
+2026-11-28 11:24:14,913 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,913 INFO STEP result percept: {'pos': (2, 2), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 92, 'mission_over': False}
+2026-11-28 11:24:14,913 INFO TELL percept: {'pos': (2, 2), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 92, 'mission_over': False}
+2026-11-28 11:24:14,913 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,914 INFO STEP result percept: {'pos': (1, 2), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 91, 'mission_over': False}
+2026-11-28 11:24:14,914 INFO TELL percept: {'pos': (1, 2), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 91, 'mission_over': False}
+2026-11-28 11:24:14,914 INFO ASK next action -> ('MOVE', 'E')
+2026-11-28 11:24:14,914 INFO STEP result percept: {'pos': (1, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 90, 'mission_over': False}
+2026-11-28 11:24:14,914 INFO TELL percept: {'pos': (1, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 90, 'mission_over': False}
+2026-11-28 11:24:14,914 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,914 INFO STEP result percept: {'pos': (2, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 89, 'mission_over': False}
+2026-11-28 11:24:14,914 INFO TELL percept: {'pos': (2, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 89, 'mission_over': False}
+2026-11-28 11:24:14,914 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,914 INFO STEP result percept: {'pos': (3, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 88, 'mission_over': False}
+2026-11-28 11:24:14,914 INFO TELL percept: {'pos': (3, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 88, 'mission_over': False}
+2026-11-28 11:24:14,914 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,914 INFO STEP result percept: {'pos': (4, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 87, 'mission_over': False}
+2026-11-28 11:24:14,914 INFO TELL percept: {'pos': (4, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 87, 'mission_over': False}
+2026-11-28 11:24:14,914 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,914 INFO STEP result percept: {'pos': (5, 3), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 86, 'mission_over': False}
+2026-11-28 11:24:14,914 INFO TELL percept: {'pos': (5, 3), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 86, 'mission_over': False}
+2026-11-28 11:24:14,915 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,915 INFO STEP result percept: {'pos': (4, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 85, 'mission_over': False}
+2026-11-28 11:24:14,915 INFO TELL percept: {'pos': (4, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 85, 'mission_over': False}
+2026-11-28 11:24:14,915 INFO ASK next action -> ('MOVE', 'E')
+2026-11-28 11:24:14,915 INFO STEP result percept: {'pos': (4, 4), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 84, 'mission_over': False}
+2026-11-28 11:24:14,915 INFO TELL percept: {'pos': (4, 4), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 84, 'mission_over': False}
+2026-11-28 11:24:14,915 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,915 INFO STEP result percept: {'pos': (5, 4), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 83, 'mission_over': False}
+2026-11-28 11:24:14,915 INFO TELL percept: {'pos': (5, 4), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 83, 'mission_over': False}
+2026-11-28 11:24:14,915 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,915 INFO STEP result percept: {'pos': (6, 4), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 82, 'mission_over': False}
+2026-11-28 11:24:14,915 INFO TELL percept: {'pos': (6, 4), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 82, 'mission_over': False}
+2026-11-28 11:24:14,915 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,915 INFO STEP result percept: {'pos': (7, 4), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 81, 'mission_over': False}
+2026-11-28 11:24:14,915 INFO TELL percept: {'pos': (7, 4), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 81, 'mission_over': False}
+2026-11-28 11:24:14,915 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,915 INFO STEP result percept: {'pos': (6, 4), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 80, 'mission_over': False}
+2026-11-28 11:24:14,915 INFO TELL percept: {'pos': (6, 4), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 80, 'mission_over': False}
+2026-11-28 11:24:14,916 INFO ASK next action -> ('MOVE', 'E')
+2026-11-28 11:24:14,916 INFO STEP result percept: {'pos': (6, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 79, 'mission_over': False}
+2026-11-28 11:24:14,916 INFO TELL percept: {'pos': (6, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 79, 'mission_over': False}
+2026-11-28 11:24:14,916 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,916 INFO STEP result percept: {'pos': (7, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 78, 'mission_over': False}
+2026-11-28 11:24:14,916 INFO TELL percept: {'pos': (7, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 78, 'mission_over': False}
+2026-11-28 11:24:14,916 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,917 INFO STEP result percept: {'pos': (8, 5), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 77, 'mission_over': False}
+2026-11-28 11:24:14,917 INFO TELL percept: {'pos': (8, 5), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 77, 'mission_over': False}
+2026-11-28 11:24:14,917 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,917 INFO STEP result percept: {'pos': (7, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 76, 'mission_over': False}
+2026-11-28 11:24:14,917 INFO TELL percept: {'pos': (7, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 76, 'mission_over': False}
+2026-11-28 11:24:14,917 INFO ASK next action -> ('MOVE', 'E')
+2026-11-28 11:24:14,917 INFO STEP result percept: {'pos': (7, 6), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 75, 'mission_over': False}
+2026-11-28 11:24:14,917 INFO TELL percept: {'pos': (7, 6), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 75, 'mission_over': False}
+2026-11-28 11:24:14,917 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,917 INFO STEP result percept: {'pos': (8, 6), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 74, 'mission_over': False}
+2026-11-28 11:24:14,917 INFO TELL percept: {'pos': (8, 6), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 74, 'mission_over': False}
+2026-11-28 11:24:14,917 INFO ASK next action -> ('MOVE', 'E')
+2026-11-28 11:24:14,917 INFO STEP result percept: {'pos': (8, 7), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 73, 'mission_over': False}
+2026-11-28 11:24:14,917 INFO TELL percept: {'pos': (8, 7), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 73, 'mission_over': False}
+2026-11-28 11:24:14,917 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,917 INFO STEP result percept: {'pos': (7, 7), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 72, 'mission_over': False}
+2026-11-28 11:24:14,917 INFO TELL percept: {'pos': (7, 7), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 72, 'mission_over': False}
+2026-11-28 11:24:14,917 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,917 INFO STEP result percept: {'pos': (6, 7), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 71, 'mission_over': False}
+2026-11-28 11:24:14,917 INFO TELL percept: {'pos': (6, 7), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 71, 'mission_over': False}
+2026-11-28 11:24:14,917 INFO ASK next action -> ('MOVE', 'W')
+2026-11-28 11:24:14,917 INFO STEP result percept: {'pos': (6, 6), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 70, 'mission_over': False}
+2026-11-28 11:24:14,918 INFO TELL percept: {'pos': (6, 6), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 70, 'mission_over': False}
+2026-11-28 11:24:14,918 INFO ASK next action -> ('MOVE', 'W')
+2026-11-28 11:24:14,918 INFO STEP result percept: {'pos': (6, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 69, 'mission_over': False}
+2026-11-28 11:24:14,918 INFO TELL percept: {'pos': (6, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 69, 'mission_over': False}
+2026-11-28 11:24:14,918 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,918 INFO STEP result percept: {'pos': (5, 5), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 68, 'mission_over': False}
+2026-11-28 11:24:14,918 INFO TELL percept: {'pos': (5, 5), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 68, 'mission_over': False}
+2026-11-28 11:24:14,918 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,918 INFO STEP result percept: {'pos': (4, 5), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 67, 'mission_over': False}
+2026-11-28 11:24:14,918 INFO TELL percept: {'pos': (4, 5), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 67, 'mission_over': False}
+2026-11-28 11:24:14,918 INFO ASK next action -> ('MOVE', 'W')
+2026-11-28 11:24:14,918 INFO STEP result percept: {'pos': (4, 4), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 66, 'mission_over': False}
+2026-11-28 11:24:14,918 INFO TELL percept: {'pos': (4, 4), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 66, 'mission_over': False}
+2026-11-28 11:24:14,918 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,918 INFO STEP result percept: {'pos': (3, 4), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 65, 'mission_over': False}
+2026-11-28 11:24:14,918 INFO TELL percept: {'pos': (3, 4), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 65, 'mission_over': False}
+2026-11-28 11:24:14,919 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,919 INFO STEP result percept: {'pos': (2, 4), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 64, 'mission_over': False}
+2026-11-28 11:24:14,919 INFO TELL percept: {'pos': (2, 4), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 64, 'mission_over': False}
+2026-11-28 11:24:14,919 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,919 INFO STEP result percept: {'pos': (1, 4), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 63, 'mission_over': False}
+2026-11-28 11:24:14,919 INFO TELL percept: {'pos': (1, 4), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 63, 'mission_over': False}
+2026-11-28 11:24:14,919 INFO ASK next action -> ('MOVE', 'E')
+2026-11-28 11:24:14,919 INFO STEP result percept: {'pos': (1, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 62, 'mission_over': False}
+2026-11-28 11:24:14,919 INFO TELL percept: {'pos': (1, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 62, 'mission_over': False}
+2026-11-28 11:24:14,919 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,919 INFO STEP result percept: {'pos': (2, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 61, 'mission_over': False}
+2026-11-28 11:24:14,919 INFO TELL percept: {'pos': (2, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 61, 'mission_over': False}
+2026-11-28 11:24:14,919 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,919 INFO STEP result percept: {'pos': (3, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 60, 'mission_over': False}
+2026-11-28 11:24:14,919 INFO TELL percept: {'pos': (3, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 60, 'mission_over': False}
+2026-11-28 11:24:14,919 INFO ASK next action -> ('MOVE', 'E')
+2026-11-28 11:24:14,919 INFO STEP result percept: {'pos': (3, 6), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 59, 'mission_over': False}
+2026-11-28 11:24:14,919 INFO TELL percept: {'pos': (3, 6), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 59, 'mission_over': False}
+2026-11-28 11:24:14,919 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,919 INFO STEP result percept: {'pos': (2, 6), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 58, 'mission_over': False}
+2026-11-28 11:24:14,919 INFO TELL percept: {'pos': (2, 6), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 58, 'mission_over': False}
+2026-11-28 11:24:14,919 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,919 INFO STEP result percept: {'pos': (1, 6), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 57, 'mission_over': False}
+2026-11-28 11:24:14,919 INFO TELL percept: {'pos': (1, 6), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 57, 'mission_over': False}
+2026-11-28 11:24:14,919 INFO ASK next action -> ('MOVE', 'E')
+2026-11-28 11:24:14,919 INFO STEP result percept: {'pos': (1, 7), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 56, 'mission_over': False}
+2026-11-28 11:24:14,919 INFO TELL percept: {'pos': (1, 7), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 56, 'mission_over': False}
+2026-11-28 11:24:14,920 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,920 INFO STEP result percept: {'pos': (2, 7), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 55, 'mission_over': False}
+2026-11-28 11:24:14,920 INFO TELL percept: {'pos': (2, 7), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 55, 'mission_over': False}
+2026-11-28 11:24:14,920 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,920 INFO STEP result percept: {'pos': (3, 7), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 54, 'mission_over': False}
+2026-11-28 11:24:14,920 INFO TELL percept: {'pos': (3, 7), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 54, 'mission_over': False}
+2026-11-28 11:24:14,920 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,920 INFO STEP result percept: {'pos': (4, 7), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 53, 'mission_over': False}
+2026-11-28 11:24:14,920 INFO TELL percept: {'pos': (4, 7), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 53, 'mission_over': False}
+2026-11-28 11:24:14,920 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,920 INFO STEP result percept: {'pos': (3, 7), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 52, 'mission_over': False}
+2026-11-28 11:24:14,920 INFO TELL percept: {'pos': (3, 7), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 52, 'mission_over': False}
+2026-11-28 11:24:14,920 INFO ASK next action -> ('MOVE', 'E')
+2026-11-28 11:24:14,920 INFO STEP result percept: {'pos': (3, 8), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 51, 'mission_over': False}
+2026-11-28 11:24:14,920 INFO TELL percept: {'pos': (3, 8), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 51, 'mission_over': False}
+2026-11-28 11:24:14,920 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,920 INFO STEP result percept: {'pos': (4, 8), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 50, 'mission_over': False}
+2026-11-28 11:24:14,920 INFO TELL percept: {'pos': (4, 8), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 50, 'mission_over': False}
+2026-11-28 11:24:14,920 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,920 INFO STEP result percept: {'pos': (5, 8), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 49, 'mission_over': False}
+2026-11-28 11:24:14,920 INFO TELL percept: {'pos': (5, 8), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 49, 'mission_over': False}
+2026-11-28 11:24:14,920 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,920 INFO STEP result percept: {'pos': (4, 8), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 48, 'mission_over': False}
+2026-11-28 11:24:14,920 INFO TELL percept: {'pos': (4, 8), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 48, 'mission_over': False}
+2026-11-28 11:24:14,920 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,920 INFO STEP result percept: {'pos': (3, 8), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 47, 'mission_over': False}
+2026-11-28 11:24:14,920 INFO TELL percept: {'pos': (3, 8), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 47, 'mission_over': False}
+2026-11-28 11:24:14,920 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,921 INFO STEP result percept: {'pos': (2, 8), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 46, 'mission_over': False}
+2026-11-28 11:24:14,921 INFO TELL percept: {'pos': (2, 8), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 46, 'mission_over': False}
+2026-11-28 11:24:14,921 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,921 INFO STEP result percept: {'pos': (1, 8), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 45, 'mission_over': False}
+2026-11-28 11:24:14,921 INFO TELL percept: {'pos': (1, 8), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 45, 'mission_over': False}
+2026-11-28 11:24:14,921 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,921 INFO STEP result percept: {'pos': (2, 8), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 44, 'mission_over': False}
+2026-11-28 11:24:14,921 INFO TELL percept: {'pos': (2, 8), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 44, 'mission_over': False}
+2026-11-28 11:24:14,921 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,921 INFO STEP result percept: {'pos': (3, 8), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 43, 'mission_over': False}
+2026-11-28 11:24:14,921 INFO TELL percept: {'pos': (3, 8), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 43, 'mission_over': False}
+2026-11-28 11:24:14,921 INFO ASK next action -> ('MOVE', 'W')
+2026-11-28 11:24:14,921 INFO STEP result percept: {'pos': (3, 7), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 42, 'mission_over': False}
+2026-11-28 11:24:14,921 INFO TELL percept: {'pos': (3, 7), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 42, 'mission_over': False}
+2026-11-28 11:24:14,921 INFO ASK next action -> ('MOVE', 'W')
+2026-11-28 11:24:14,921 INFO STEP result percept: {'pos': (3, 6), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 41, 'mission_over': False}
+2026-11-28 11:24:14,921 INFO TELL percept: {'pos': (3, 6), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 41, 'mission_over': False}
+2026-11-28 11:24:14,922 INFO ASK next action -> ('MOVE', 'W')
+2026-11-28 11:24:14,922 INFO STEP result percept: {'pos': (3, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 40, 'mission_over': False}
+2026-11-28 11:24:14,922 INFO TELL percept: {'pos': (3, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 40, 'mission_over': False}
+2026-11-28 11:24:14,922 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,922 INFO STEP result percept: {'pos': (4, 5), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 39, 'mission_over': False}
+2026-11-28 11:24:14,922 INFO TELL percept: {'pos': (4, 5), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 39, 'mission_over': False}
+2026-11-28 11:24:14,922 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,922 INFO STEP result percept: {'pos': (5, 5), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 38, 'mission_over': False}
+2026-11-28 11:24:14,922 INFO TELL percept: {'pos': (5, 5), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 38, 'mission_over': False}
+2026-11-28 11:24:14,922 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,922 INFO STEP result percept: {'pos': (6, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 37, 'mission_over': False}
+2026-11-28 11:24:14,922 INFO TELL percept: {'pos': (6, 5), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 37, 'mission_over': False}
+2026-11-28 11:24:14,922 INFO ASK next action -> ('MOVE', 'W')
+2026-11-28 11:24:14,922 INFO STEP result percept: {'pos': (6, 4), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 36, 'mission_over': False}
+2026-11-28 11:24:14,922 INFO TELL percept: {'pos': (6, 4), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 36, 'mission_over': False}
+2026-11-28 11:24:14,922 INFO ASK next action -> ('MOVE', 'W')
+2026-11-28 11:24:14,922 INFO STEP result percept: {'pos': (6, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 35, 'mission_over': False}
+2026-11-28 11:24:14,922 INFO TELL percept: {'pos': (6, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 35, 'mission_over': False}
+2026-11-28 11:24:14,922 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,922 INFO STEP result percept: {'pos': (7, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 34, 'mission_over': False}
+2026-11-28 11:24:14,922 INFO TELL percept: {'pos': (7, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 34, 'mission_over': False}
+2026-11-28 11:24:14,922 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,922 INFO STEP result percept: {'pos': (8, 3), 'tremor': True, 'signal': 'WEAK', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 33, 'mission_over': False}
+2026-11-28 11:24:14,922 INFO TELL percept: {'pos': (8, 3), 'tremor': True, 'signal': 'WEAK', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 33, 'mission_over': False}
+2026-11-28 11:24:14,922 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,922 INFO STEP result percept: {'pos': (7, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 32, 'mission_over': False}
+2026-11-28 11:24:14,923 INFO TELL percept: {'pos': (7, 3), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 32, 'mission_over': False}
+2026-11-28 11:24:14,923 INFO ASK next action -> ('MOVE', 'W')
+2026-11-28 11:24:14,923 INFO STEP result percept: {'pos': (7, 2), 'tremor': False, 'signal': 'WEAK', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 31, 'mission_over': False}
+2026-11-28 11:24:14,923 INFO TELL percept: {'pos': (7, 2), 'tremor': False, 'signal': 'WEAK', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 31, 'mission_over': False}
+2026-11-28 11:24:14,923 INFO ASK next action -> ('MOVE', 'N')
+2026-11-28 11:24:14,923 INFO STEP result percept: {'pos': (8, 2), 'tremor': False, 'signal': 'STRONG', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 30, 'mission_over': False}
+2026-11-28 11:24:14,923 INFO TELL percept: {'pos': (8, 2), 'tremor': False, 'signal': 'STRONG', 'last_result': 'OK', 'agent_alive': True, 'has_file': False, 'actions_left': 30, 'mission_over': False}
+2026-11-28 11:24:14,923 INFO ASK next action -> ('MOVE', 'W')
+2026-11-28 11:24:14,923 INFO STEP result percept: {'pos': (8, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'FOUND_FILE', 'agent_alive': True, 'has_file': True, 'actions_left': 29, 'mission_over': False}
+2026-11-28 11:24:14,923 INFO TELL percept: {'pos': (8, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'FOUND_FILE', 'agent_alive': True, 'has_file': True, 'actions_left': 29, 'mission_over': False}
+2026-11-28 11:24:14,923 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,923 INFO STEP result percept: {'pos': (7, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': True, 'actions_left': 28, 'mission_over': False}
+2026-11-28 11:24:14,923 INFO TELL percept: {'pos': (7, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': True, 'actions_left': 28, 'mission_over': False}
+2026-11-28 11:24:14,923 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,923 INFO STEP result percept: {'pos': (6, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': True, 'actions_left': 27, 'mission_over': False}
+2026-11-28 11:24:14,923 INFO TELL percept: {'pos': (6, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': True, 'actions_left': 27, 'mission_over': False}
+2026-11-28 11:24:14,923 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,923 INFO STEP result percept: {'pos': (5, 1), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': True, 'actions_left': 26, 'mission_over': False}
+2026-11-28 11:24:14,923 INFO TELL percept: {'pos': (5, 1), 'tremor': True, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': True, 'actions_left': 26, 'mission_over': False}
+2026-11-28 11:24:14,923 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,923 INFO STEP result percept: {'pos': (4, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': True, 'actions_left': 25, 'mission_over': False}
+2026-11-28 11:24:14,923 INFO TELL percept: {'pos': (4, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': True, 'actions_left': 25, 'mission_over': False}
+2026-11-28 11:24:14,923 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,923 INFO STEP result percept: {'pos': (3, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': True, 'actions_left': 24, 'mission_over': False}
+2026-11-28 11:24:14,923 INFO TELL percept: {'pos': (3, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': True, 'actions_left': 24, 'mission_over': False}
+2026-11-28 11:24:14,924 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,924 INFO STEP result percept: {'pos': (2, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': True, 'actions_left': 23, 'mission_over': False}
+2026-11-28 11:24:14,924 INFO TELL percept: {'pos': (2, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': True, 'actions_left': 23, 'mission_over': False}
+2026-11-28 11:24:14,924 INFO ASK next action -> ('MOVE', 'S')
+2026-11-28 11:24:14,924 INFO STEP result percept: {'pos': (1, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': True, 'actions_left': 22, 'mission_over': False}
+2026-11-28 11:24:14,924 INFO TELL percept: {'pos': (1, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'OK', 'agent_alive': True, 'has_file': True, 'actions_left': 22, 'mission_over': False}
+2026-11-28 11:24:14,924 INFO ASK next action -> ('EXTRACT',)
+2026-11-28 11:24:14,924 INFO STEP result percept: {'pos': (1, 1), 'tremor': False, 'signal': 'NONE', 'last_result': 'EXTRACTED', 'agent_alive': True, 'has_file': True, 'actions_left': 21, 'mission_over': True}
+2026-11-28 11:24:14,924 INFO MISSION summary: {'map': 'map_B', 'file_extracted': True, 'agent_alive': True, 'actions_used': 79, 'actions_left': 21}
